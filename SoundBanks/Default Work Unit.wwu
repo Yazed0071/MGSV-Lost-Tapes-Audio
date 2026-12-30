@@ -1,0 +1,25 @@
+<?xml version='1.0' encoding='utf-8'?>
+<WwiseDocument Type="WorkUnit" ID="{DCA9843C-C20A-43C1-802D-A4C38DB9271B}" SchemaVersion="62">
+	<SoundBanks>
+		<WorkUnit Name="Default Work Unit" ID="{DCA9843C-C20A-43C1-802D-A4C38DB9271B}" PersistMode="Standalone">
+			<ChildrenList>
+				<SoundBank Name="LostTapes_radio_all" ID="{EA1B74F3-414B-B64C-3086-34CC90C28E0F}">
+					<ObjectInclusionList>
+						<ObjectRef Name="Play_LostTapes_quiet_tp_lt_bgm_01_06" ID="{61DDA7C2-578A-413C-AA5E-A48191DB20BB}" WorkUnitID="{2FB8E7A0-EA35-4FBF-AC0B-920B3B1BCE8A}" Filter="7" Origin="Manual" />
+						<ObjectRef Name="Play_sfx_radio_tp_lt_bgm_01_09" ID="{63D18727-4D94-4561-8730-8ECF1D5E4951}" WorkUnitID="{2FB8E7A0-EA35-4FBF-AC0B-920B3B1BCE8A}" Filter="7" Origin="Manual" />
+						<ObjectRef Name="Play_LostTapes_quiet_tp_lt_bgm_01_09" ID="{3949B6DB-C45C-457C-8A50-4416A2B908C7}" WorkUnitID="{2FB8E7A0-EA35-4FBF-AC0B-920B3B1BCE8A}" Filter="7" Origin="Manual" />
+						<ObjectRef Name="Play_sfx_radio_tp_lt_bgm_01_12" ID="{51A6FCCE-00F0-406A-A473-CFF1F5F3038B}" WorkUnitID="{2FB8E7A0-EA35-4FBF-AC0B-920B3B1BCE8A}" Filter="7" Origin="Manual" />
+						<ObjectRef Name="Play_LostTapes_quiet_tp_lt_bgm_01_12" ID="{ABA24C8A-3EDC-47FE-BAF0-E1E81F94B0AE}" WorkUnitID="{2FB8E7A0-EA35-4FBF-AC0B-920B3B1BCE8A}" Filter="7" Origin="Manual" />
+						<ObjectRef Name="Play_sfx_radio_tp_lt_bgm_01_13" ID="{04C08C0B-CAF0-47F0-9CFC-99F49C19E431}" WorkUnitID="{2FB8E7A0-EA35-4FBF-AC0B-920B3B1BCE8A}" Filter="7" Origin="Manual" />
+						<ObjectRef Name="Play_LostTapes_quiet_tp_lt_bgm_01_13" ID="{37C2825D-FBDA-4176-A510-DE11D319595B}" WorkUnitID="{2FB8E7A0-EA35-4FBF-AC0B-920B3B1BCE8A}" Filter="7" Origin="Manual" />
+						<ObjectRef Name="Play_LostTapes_quiet_tp_lt_bgm_01_14" ID="{9EEF15E3-6689-447D-8FE7-60D342BFFDFB}" WorkUnitID="{2FB8E7A0-EA35-4FBF-AC0B-920B3B1BCE8A}" Filter="7" Origin="Manual" />
+						<ObjectRef Name="Play_sfx_radio_tp_lt_bgm_01_15" ID="{A60B5A3E-B05C-432D-AD5E-E48F9DD3606D}" WorkUnitID="{2FB8E7A0-EA35-4FBF-AC0B-920B3B1BCE8A}" Filter="7" Origin="Manual" />
+						<ObjectRef Name="Play_LostTapes_quiet_tp_lt_bgm_01_15" ID="{3776EA8B-C1C6-4A96-85B4-A34F10E7286E}" WorkUnitID="{2FB8E7A0-EA35-4FBF-AC0B-920B3B1BCE8A}" Filter="7" Origin="Manual" />
+					</ObjectInclusionList>
+					<ObjectExclusionList />
+					<GameSyncExclusionList />
+				</SoundBank>
+			</ChildrenList>
+		</WorkUnit>
+	</SoundBanks>
+</WwiseDocument>

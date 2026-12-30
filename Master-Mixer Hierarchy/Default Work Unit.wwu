@@ -1,0 +1,57 @@
+<?xml version='1.0' encoding='utf-8'?>
+<WwiseDocument Type="WorkUnit" ID="{5EA89AA1-319C-4D02-9F09-FA6CAEBE7F9C}" SchemaVersion="62">
+	<Busses>
+		<WorkUnit Name="Default Work Unit" ID="{5EA89AA1-319C-4D02-9F09-FA6CAEBE7F9C}" PersistMode="Standalone">
+			<ChildrenList>
+				<Bus Name="Master Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}">
+					<Comment>3803692087</Comment>
+					<ChildrenList>
+						<Bus Name="environmental bus" ID="{DE819923-A650-4D27-8A43-DC08F63A6E68}">
+							<Comment>3600197733</Comment>
+							<ChildrenList>
+								<Bus Name="env music" ID="{063EFE40-A783-4B89-831C-94C7A23FD8C4}">
+									<Comment>2118806927</Comment>
+									<PropertyList>
+										<Property Name="BusVolume" Type="Real64">
+											<ValueList>
+												<Value>-5.5</Value>
+											</ValueList>
+										</Property>
+									</PropertyList>
+									<ChildrenList>
+										<Bus Name="env radio" ID="{E48A0619-1DC2-46DE-9739-188A806DF3F6}">
+											<Comment>3700388703</Comment>
+										</Bus>
+									</ChildrenList>
+								</Bus>
+							</ChildrenList>
+							<StateInfo>
+								<StateGroupList>
+									<StateGroupInfo>
+										<StateGroupRef Name="pause" ID="{C2AAA4E7-3B9A-471F-95BC-279A762F07A5}" />
+									</StateGroupInfo>
+								</StateGroupList>
+								<CustomStateList>
+									<CustomState>
+										<StateRef Name="on" ID="{7828E4B5-623D-45A1-9056-EB3848238DF4}" />
+										<State Name="Custom State" ID="{8A16B760-6E95-4B68-9C42-9F5A7E40D4EF}" ShortID="267195510">
+											<PropertyList>
+												<Property Name="BusVolume" Type="Real64" Value="-200" />
+											</PropertyList>
+										</State>
+									</CustomState>
+								</CustomStateList>
+							</StateInfo>
+						</Bus>
+					</ChildrenList>
+				</Bus>
+				<Bus Name="Master Secondary Bus" ID="{D2E0BC7E-7B3F-4FFE-A670-FAE02761B631}">
+					<Comment>805203703</Comment>
+				</Bus>
+				<MotionBus Name="Master Motion Bus" ID="{20A630BA-3398-4676-B927-1004DFE41FD8}">
+					<Comment>3011552261</Comment>
+				</MotionBus>
+			</ChildrenList>
+		</WorkUnit>
+	</Busses>
+</WwiseDocument>

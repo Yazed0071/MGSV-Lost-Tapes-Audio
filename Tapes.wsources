@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Cassette tapes (Assets/tpp/sound/external/tape). One Source per tape: the WAV in Originals\SFX and the
+     .wem name the game loads (the tape fileName). Generate SoundBanks writes them to GeneratedSoundBanks\Windows\Tapes.
+     Keep comments up here: Wwise 2013 rejects the list if there are comments between the Source lines.
+       tp_lt_bgm_01_06  Different State                       tp_lt_bgm_01_13  The Guitar Says Hello
+       tp_lt_bgm_01_09  Defiance                              tp_lt_bgm_01_14  Death Metal Gear - Ground Up Zeroes
+       tp_lt_bgm_01_12  Montage                               tp_lt_bgm_01_15  That Itchy Feeling -->
+<ExternalSourcesList SchemaVersion="1" Root="Originals\SFX">
+	<Source Path="tp_lt_bgm_01_06.wav" Conversion="Default Conversion Settings" Destination="tp_lt_bgm_01_06.wem"/>
+	<Source Path="tp_lt_bgm_01_09.wav" Conversion="Default Conversion Settings" Destination="tp_lt_bgm_01_09.wem"/>
+	<Source Path="tp_lt_bgm_01_12.wav" Conversion="Default Conversion Settings" Destination="tp_lt_bgm_01_12.wem"/>
+	<Source Path="tp_lt_bgm_01_13.wav" Conversion="Default Conversion Settings" Destination="tp_lt_bgm_01_13.wem"/>
+	<Source Path="tp_lt_bgm_01_14.wav" Conversion="Default Conversion Settings" Destination="tp_lt_bgm_01_14.wem"/>
+	<Source Path="tp_lt_bgm_01_15.wav" Conversion="Default Conversion Settings" Destination="tp_lt_bgm_01_15.wem"/>
+</ExternalSourcesList>

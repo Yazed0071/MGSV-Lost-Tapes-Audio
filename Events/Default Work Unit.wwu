@@ -1,0 +1,119 @@
+<?xml version='1.0' encoding='utf-8'?>
+<WwiseDocument Type="WorkUnit" ID="{2FB8E7A0-EA35-4FBF-AC0B-920B3B1BCE8A}" SchemaVersion="62">
+	<Events>
+		<WorkUnit Name="Default Work Unit" ID="{2FB8E7A0-EA35-4FBF-AC0B-920B3B1BCE8A}" PersistMode="Standalone">
+			<ChildrenList>
+				<Event Name="Play_sfx_radio_tp_lt_bgm_01_09" ID="{63D18727-4D94-4561-8730-8ECF1D5E4951}">
+					<ChildrenList>
+						<Action Name="Play" ID="{A86B1032-3A22-448C-87FB-427E44955F8C}" ShortID="382661155" Type="Play" Scope="One" Global="false">
+							<ElementList>
+								<Element ID="{16ADCD2F-B47F-4D85-805D-2F5D77DFB43C}" Global="false">
+									<ObjectRef Name="radio_tp_lt_bgm_01_09" ID="{5F26D677-6CA4-439A-A1B9-3B9B80012FF7}" WorkUnitID="{B50B270A-67BA-4ECF-977F-CE211E45412F}" />
+								</Element>
+							</ElementList>
+						</Action>
+					</ChildrenList>
+				</Event>
+				<Event Name="Play_sfx_radio_tp_lt_bgm_01_12" ID="{51A6FCCE-00F0-406A-A473-CFF1F5F3038B}">
+					<ChildrenList>
+						<Action Name="Play" ID="{17CE22E7-44CA-4464-8360-9801DF1A5117}" ShortID="17938730" Type="Play" Scope="One" Global="false">
+							<ElementList>
+								<Element ID="{1FCFE528-BB85-4F54-ABBC-71272CF7F66E}" Global="false">
+									<ObjectRef Name="radio_tp_lt_bgm_01_12" ID="{BEA4DB3B-FBD7-4B28-92D9-F0AFCC277A36}" WorkUnitID="{B50B270A-67BA-4ECF-977F-CE211E45412F}" />
+								</Element>
+							</ElementList>
+						</Action>
+					</ChildrenList>
+				</Event>
+				<Event Name="Play_sfx_radio_tp_lt_bgm_01_13" ID="{04C08C0B-CAF0-47F0-9CFC-99F49C19E431}">
+					<ChildrenList>
+						<Action Name="Play" ID="{80D21D07-0761-4B97-9457-F374F8758ABB}" ShortID="1034252834" Type="Play" Scope="One" Global="false">
+							<ElementList>
+								<Element ID="{6F80CC27-E6F8-4455-B87A-A0062077EBA1}" Global="false">
+									<ObjectRef Name="radio_tp_lt_bgm_01_13" ID="{6F1FCD81-0AC8-4C0A-8021-9D8D1FE14B54}" WorkUnitID="{B50B270A-67BA-4ECF-977F-CE211E45412F}" />
+								</Element>
+							</ElementList>
+						</Action>
+					</ChildrenList>
+				</Event>
+				<Event Name="Play_sfx_radio_tp_lt_bgm_01_15" ID="{A60B5A3E-B05C-432D-AD5E-E48F9DD3606D}">
+					<ChildrenList>
+						<Action Name="Play" ID="{C2A0F7A2-DEF1-43E5-8270-A198B1644E58}" ShortID="887735724" Type="Play" Scope="One" Global="false">
+							<ElementList>
+								<Element ID="{76494445-3ED9-4DFA-8D83-E697AD38BE12}" Global="false">
+									<ObjectRef Name="radio_tp_lt_bgm_01_15" ID="{0BD19A42-2E40-4ACC-A3AD-5293BF38C656}" WorkUnitID="{B50B270A-67BA-4ECF-977F-CE211E45412F}" />
+								</Element>
+							</ElementList>
+						</Action>
+					</ChildrenList>
+				</Event>
+				<Event Name="Play_LostTapes_quiet_tp_lt_bgm_01_06" ID="{61DDA7C2-578A-413C-AA5E-A48191DB20BB}">
+					<ChildrenList>
+						<Action Name="Play" ID="{BD17D120-ECC8-41D8-88C6-4B0DA69A799A}" ShortID="3283026830" Type="Play" Scope="One" Global="false">
+							<ElementList>
+								<Element ID="{58EDAF17-21DF-4DD1-B607-9F4A8B7D143E}" Global="false">
+									<ObjectRef Name="LostTapes_quiet_tp_lt_bgm_01_06" ID="{7569E3B5-486B-4CBF-947D-299A20257C98}" WorkUnitID="{B50B270A-67BA-4ECF-977F-CE211E45412F}" />
+								</Element>
+							</ElementList>
+						</Action>
+					</ChildrenList>
+				</Event>
+				<Event Name="Play_LostTapes_quiet_tp_lt_bgm_01_09" ID="{3949B6DB-C45C-457C-8A50-4416A2B908C7}">
+					<ChildrenList>
+						<Action Name="Play" ID="{E026DBBE-EA0C-48DB-86F8-206BE2AC0777}" ShortID="3283026817" Type="Play" Scope="One" Global="false">
+							<ElementList>
+								<Element ID="{A84929C0-9185-477C-AFA0-CB72A672727F}" Global="false">
+									<ObjectRef Name="LostTapes_quiet_tp_lt_bgm_01_09" ID="{A07B9CE8-61EB-48EC-BC28-3F4E7F266889}" WorkUnitID="{B50B270A-67BA-4ECF-977F-CE211E45412F}" />
+								</Element>
+							</ElementList>
+						</Action>
+					</ChildrenList>
+				</Event>
+				<Event Name="Play_LostTapes_quiet_tp_lt_bgm_01_12" ID="{ABA24C8A-3EDC-47FE-BAF0-E1E81F94B0AE}">
+					<ChildrenList>
+						<Action Name="Play" ID="{B21D9764-E90B-4047-AB6D-96949E326549}" ShortID="3299804537" Type="Play" Scope="One" Global="false">
+							<ElementList>
+								<Element ID="{56C74DC1-2AC7-475B-901C-D947C858A94B}" Global="false">
+									<ObjectRef Name="LostTapes_quiet_tp_lt_bgm_01_12" ID="{89560D61-4A3E-4150-9403-3B41ADD3164F}" WorkUnitID="{B50B270A-67BA-4ECF-977F-CE211E45412F}" />
+								</Element>
+							</ElementList>
+						</Action>
+					</ChildrenList>
+				</Event>
+				<Event Name="Play_LostTapes_quiet_tp_lt_bgm_01_13" ID="{37C2825D-FBDA-4176-A510-DE11D319595B}">
+					<ChildrenList>
+						<Action Name="Play" ID="{11272557-B43E-483F-921D-65F39E368D7F}" ShortID="3299804536" Type="Play" Scope="One" Global="false">
+							<ElementList>
+								<Element ID="{1C6F2DEC-5E0A-4EA0-80F1-62B7BDABB635}" Global="false">
+									<ObjectRef Name="LostTapes_quiet_tp_lt_bgm_01_13" ID="{81ADB4EF-1C89-437B-A2DA-A52BDACDB9A0}" WorkUnitID="{B50B270A-67BA-4ECF-977F-CE211E45412F}" />
+								</Element>
+							</ElementList>
+						</Action>
+					</ChildrenList>
+				</Event>
+				<Event Name="Play_LostTapes_quiet_tp_lt_bgm_01_14" ID="{9EEF15E3-6689-447D-8FE7-60D342BFFDFB}">
+					<ChildrenList>
+						<Action Name="Play" ID="{CF4329EC-F57B-42BB-BD9D-2A17B5EA5BA0}" ShortID="3299804543" Type="Play" Scope="One" Global="false">
+							<ElementList>
+								<Element ID="{2894F1DD-ECC7-4E2E-BBD8-A901FC2140D8}" Global="false">
+									<ObjectRef Name="LostTapes_quiet_tp_lt_bgm_01_14" ID="{670043F8-FF86-48A2-91D2-C984D15FA714}" WorkUnitID="{B50B270A-67BA-4ECF-977F-CE211E45412F}" />
+								</Element>
+							</ElementList>
+						</Action>
+					</ChildrenList>
+				</Event>
+				<Event Name="Play_LostTapes_quiet_tp_lt_bgm_01_15" ID="{3776EA8B-C1C6-4A96-85B4-A34F10E7286E}">
+					<ChildrenList>
+						<Action Name="Play" ID="{9238EF5B-AF79-461D-8A53-AE950A1DC7FA}" ShortID="3299804542" Type="Play" Scope="One" Global="false">
+							<ElementList>
+								<Element ID="{C2942EE3-BAB3-4B0C-9B3B-64A9D7DFB5AE}" Global="false">
+									<ObjectRef Name="LostTapes_quiet_tp_lt_bgm_01_15" ID="{8D4F7B6A-A599-4F59-BFF3-A40F60762A51}" WorkUnitID="{B50B270A-67BA-4ECF-977F-CE211E45412F}" />
+								</Element>
+							</ElementList>
+						</Action>
+					</ChildrenList>
+				</Event>
+			</ChildrenList>
+		</WorkUnit>
+	</Events>
+</WwiseDocument>

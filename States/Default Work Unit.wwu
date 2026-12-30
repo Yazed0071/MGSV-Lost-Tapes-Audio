@@ -1,0 +1,93 @@
+<?xml version='1.0' encoding='utf-8'?>
+<WwiseDocument Type="WorkUnit" ID="{8E64769B-4689-4126-92A0-7300A0165C9B}" SchemaVersion="62">
+	<States>
+		<WorkUnit Name="Default Work Unit" ID="{8E64769B-4689-4126-92A0-7300A0165C9B}" PersistMode="Standalone">
+			<ChildrenList>
+				<StateGroup Name="bgm_phase_state" ID="{CA8ACFB1-A05C-4404-969A-75D20103654B}">
+					<Comment>1101300679</Comment>
+					<ChildrenList>
+						<State Name="None" ID="{63C0D961-55AE-4F12-90AA-E502689343A6}" />
+						<State Name="bgm_phase_al_es" ID="{C3F6D645-FF7C-4E00-8B7C-730D3A24DB58}">
+							<Comment>1540794026
+ADDED IN TPP</Comment>
+						</State>
+						<State Name="bgm_phase_ev" ID="{0486F56D-C120-4407-B773-0E99D4939AE8}">
+							<Comment>3493654009</Comment>
+						</State>
+						<State Name="bgm_phase_al_ct" ID="{C31652FF-EFC1-49A0-A864-62D6EADECBD9}">
+							<Comment>1574349195
+ADDED IN TPP</Comment>
+						</State>
+						<State Name="bgm_phase_lost_hd" ID="{83CA956C-2D84-428E-9A51-22D9474159AF}">
+							<Comment>415354157</Comment>
+						</State>
+						<State Name="bgm_phase_lost" ID="{E2B75498-77B7-4D32-A19C-DF8CC8F5FC60}">
+							<Comment>3147827810</Comment>
+						</State>
+						<State Name="bgm_phase_ev_btt" ID="{14AA44BF-E2F6-427D-98DA-5D37D0F4CA3C}">
+							<Comment>693458286</Comment>
+						</State>
+						<State Name="bgm_phase_ev_hd" ID="{9A7EC450-F091-413A-943E-643F590EF9B5}">
+							<Comment>3843907432</Comment>
+						</State>
+						<State Name="bgm_phase_ev_str" ID="{7836670E-68BA-457E-9D89-3F802BBA13C1}">
+							<Comment>662712969</Comment>
+						</State>
+						<State Name="bgm_phase_lost_btt" ID="{0B33093F-8C22-49A5-89D2-4B9E48DA4A0F}">
+							<Comment>975513513</Comment>
+						</State>
+						<State Name="bgm_phase_lost_str" ID="{EDD2FF03-41D1-49CE-883A-E3EB5F65FB1D}">
+							<Comment>872037654</Comment>
+						</State>
+						<State Name="bgm_phase_al_btt" ID="{FBB9892F-B8DF-414E-9ACF-8E4347401AC7}">
+							<Comment>1038785980
+ADDED IN TPP</Comment>
+						</State>
+						<State Name="bgm_phase_al_hd" ID="{B12235CD-7D22-46D4-BD1F-70799DEFF0B5}">
+							<Comment>1725347918
+ADDED IN TPP</Comment>
+						</State>
+						<State Name="bgm_phase_al_str" ID="{303D49D7-13C1-4F02-A73F-C609DCA17788}">
+							<Comment>1142261811
+ADDED IN TPP</Comment>
+						</State>
+						<State Name="bgm_phase_nt" ID="{63105FBF-72D7-41B6-A210-34B72A52D085}">
+							<Comment>3644652494</Comment>
+						</State>
+						<State Name="bgm_phase_neutral" ID="{4E763236-C07A-40BE-B620-F18C93F308A7}">
+							<Comment>261399653</Comment>
+						</State>
+						<State Name="bgm_phase_al_outr" ID="{DB38D651-D1F1-4D57-80BC-150FBE3B6E27}">
+							<Comment>1502108120</Comment>
+						</State>
+					</ChildrenList>
+				</StateGroup>
+				<StateGroup Name="pause" ID="{C2AAA4E7-3B9A-471F-95BC-279A762F07A5}">
+					<Comment>3092587493</Comment>
+					<ChildrenList>
+						<State Name="None" ID="{CE5E15B2-53A3-4A31-B8F5-2A01405E2FCC}" />
+						<State Name="on" ID="{7828E4B5-623D-45A1-9056-EB3848238DF4}">
+							<Comment>1651971902
+old: 257157618</Comment>
+						</State>
+					</ChildrenList>
+				</StateGroup>
+				<StateGroup Name="mist" ID="{AC7E292D-BA29-4875-92C3-AD5F81746F76}">
+					<Comment>3062523246</Comment>
+					<ChildrenList>
+						<State Name="None" ID="{F8FA76FF-9F4D-4D43-B1D7-5E266ADE9530}" />
+						<State Name="mist_strong" ID="{8E32ACB9-C81A-4EA7-A686-D86B1E152C06}">
+							<Comment>1823676584</Comment>
+						</State>
+						<State Name="mist_weak" ID="{3F429616-A489-4AE1-BFDA-44CCE3CA251B}">
+							<Comment>2587023017</Comment>
+						</State>
+						<State Name="mist_normal" ID="{C072A66B-D59C-4C70-B909-5569D9748C09}">
+							<Comment>4055176104</Comment>
+						</State>
+					</ChildrenList>
+				</StateGroup>
+			</ChildrenList>
+		</WorkUnit>
+	</States>
+</WwiseDocument>

@@ -1,0 +1,35 @@
+<?xml version='1.0' encoding='utf-8'?>
+<WwiseDocument Type="WorkUnit" ID="{FCD41D50-238E-4F40-83AB-39B418C39417}" SchemaVersion="62">
+	<GameParameters>
+		<WorkUnit Name="Default Work Unit" ID="{FCD41D50-238E-4F40-83AB-39B418C39417}" PersistMode="Standalone">
+			<ChildrenList>
+				<GameParameter Name="obstruction_rtpc" ID="{DFBE18EB-044B-4D5E-8CC8-87E37A6DF209}">
+					<Comment>615015881</Comment>
+					<PropertyList>
+						<Property Name="InitialValue" Type="Real64" Value="0" />
+					</PropertyList>
+				</GameParameter>
+				<GameParameter Name="rear_rtpc" ID="{1623506B-C2B3-4A15-BDE5-0BF02C1208AB}">
+					<Comment>103624211</Comment>
+					<PropertyList>
+						<Property Name="InitialValue" Type="Real64" Value="0" />
+						<Property Name="Max" Type="Real64" Value="200" />
+						<Property Name="Min" Type="Real64" Value="-100" />
+					</PropertyList>
+				</GameParameter>
+				<GameParameter Name="occlusion_rtpc" ID="{E7389D3E-1DE4-4571-87BB-10C5EF485348}">
+					<Comment>2091825170</Comment>
+					<PropertyList>
+						<Property Name="InitialValue" Type="Real64" Value="0" />
+					</PropertyList>
+				</GameParameter>
+				<GameParameter Name="heli_int_level" ID="{49B0B21C-D919-4589-B0B0-437B3856FD2D}">
+					<Comment>1114599152</Comment>
+					<PropertyList>
+						<Property Name="InitialValue" Type="Real64" Value="0" />
+					</PropertyList>
+				</GameParameter>
+			</ChildrenList>
+		</WorkUnit>
+	</GameParameters>
+</WwiseDocument>

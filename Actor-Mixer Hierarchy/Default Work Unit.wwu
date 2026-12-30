@@ -1,0 +1,1022 @@
+<?xml version="1.0" encoding="utf-8"?>
+<WwiseDocument Type="WorkUnit" ID="{B50B270A-67BA-4ECF-977F-CE211E45412F}" SchemaVersion="62">
+	<AudioObjects>
+		<WorkUnit Name="Default Work Unit" ID="{B50B270A-67BA-4ECF-977F-CE211E45412F}" PersistMode="Standalone">
+			<ChildrenList>
+				<ActorMixer Name="Radio" ID="{7F45AFA7-591B-4A6C-913E-C339574CA670}" ShortID="393451418">
+					<Comment>468426767</Comment>
+					<PropertyList>
+						<Property Name="GameAuxSendVolume" Type="Real64">
+							<ValueList>
+								<Value>8</Value>
+							</ValueList>
+						</Property>
+						<Property Name="IsGlobalLimit" Type="int16" Value="1" />
+						<Property Name="Lowpass" Type="int16">
+							<RTPCList>
+								<RTPC Name="" ID="{667F9136-504F-4B47-8D68-7D9740C191E7}" ShortID="57174370">
+									<GameParameterRef Name="occlusion_rtpc" ID="{E7389D3E-1DE4-4571-87BB-10C5EF485348}" />
+									<Curve Name="" ID="{637D148D-3553-48E9-834D-FA75A8FDB183}">
+										<PropertyList>
+											<Property Name="Flags" Type="int32" Value="65537" />
+										</PropertyList>
+										<PointList>
+											<Point>
+												<XPos>0</XPos>
+												<YPos>0</YPos>
+												<Flags>5</Flags>
+												<SegmentShape>Log2</SegmentShape>
+											</Point>
+											<Point>
+												<XPos>100</XPos>
+												<YPos>62</YPos>
+												<Flags>37</Flags>
+											</Point>
+										</PointList>
+									</Curve>
+								</RTPC>
+							</RTPCList>
+						</Property>
+						<Property Name="MaxSoundPerInstance" Type="int16">
+							<ValueList>
+								<Value>1</Value>
+							</ValueList>
+						</Property>
+						<Property Name="OutputBusLowpass" Type="int16">
+							<RTPCList>
+								<RTPC Name="" ID="{A5201E6E-3C2F-4355-A77E-7CF21EEFB095}" ShortID="527756100">
+									<GameParameterRef Name="obstruction_rtpc" ID="{DFBE18EB-044B-4D5E-8CC8-87E37A6DF209}" />
+									<Curve Name="" ID="{BC5594A0-F1E0-4098-9569-36B62974FEC6}">
+										<PropertyList>
+											<Property Name="Flags" Type="int32" Value="65537" />
+										</PropertyList>
+										<PointList>
+											<Point>
+												<XPos>0</XPos>
+												<YPos>0</YPos>
+												<Flags>5</Flags>
+											</Point>
+											<Point>
+												<XPos>100</XPos>
+												<YPos>20</YPos>
+												<Flags>37</Flags>
+											</Point>
+										</PointList>
+									</Curve>
+								</RTPC>
+							</RTPCList>
+						</Property>
+						<Property Name="OutputBusVolume" Type="Real64">
+							<RTPCList>
+								<RTPC Name="" ID="{303C2AB1-1BFB-465E-9A49-974A6277869F}" ShortID="518228758">
+									<GameParameterRef Name="obstruction_rtpc" ID="{DFBE18EB-044B-4D5E-8CC8-87E37A6DF209}" />
+									<Curve Name="" ID="{621BAB4E-FBC6-4D3D-996D-E9836779DA02}">
+										<PropertyList>
+											<Property Name="Flags" Type="int32" Value="3" />
+										</PropertyList>
+										<PointList>
+											<Point>
+												<XPos>0</XPos>
+												<YPos>0</YPos>
+												<Flags>5</Flags>
+											</Point>
+											<Point>
+												<XPos>100</XPos>
+												<YPos>-1.5</YPos>
+												<Flags>37</Flags>
+											</Point>
+										</PointList>
+									</Curve>
+								</RTPC>
+							</RTPCList>
+						</Property>
+						<Property Name="PositioningType" Type="int16" Value="1" />
+						<Property Name="UseGameAuxSends" Type="bool" Value="True" />
+						<Property Name="Volume" Type="Real64">
+							<RTPCList>
+								<RTPC Name="" ID="{2E8A5B3E-DB3F-4FB0-A306-73BC5CE87DB5}" ShortID="951307893">
+									<GameParameterRef Name="occlusion_rtpc" ID="{E7389D3E-1DE4-4571-87BB-10C5EF485348}" />
+									<Curve Name="" ID="{49602248-3397-4236-8F54-2B8122A0E269}">
+										<PropertyList>
+											<Property Name="Flags" Type="int32" Value="3" />
+										</PropertyList>
+										<PointList>
+											<Point>
+												<XPos>0</XPos>
+												<YPos>0</YPos>
+												<Flags>5</Flags>
+												<SegmentShape>Exp3</SegmentShape>
+											</Point>
+											<Point>
+												<XPos>100</XPos>
+												<YPos>-30</YPos>
+												<Flags>37</Flags>
+											</Point>
+										</PointList>
+									</Curve>
+								</RTPC>
+								<RTPC Name="" ID="{C635DC5F-EE73-47B2-997C-1A53BDE91846}" ShortID="403513502">
+									<GameParameterRef Name="heli_int_level" ID="{49B0B21C-D919-4589-B0B0-437B3856FD2D}" />
+									<Curve Name="" ID="{EA6B9A28-8C5A-4C3C-A525-AE18DD3740CC}">
+										<PropertyList>
+											<Property Name="Flags" Type="int32" Value="3" />
+										</PropertyList>
+										<PointList>
+											<Point>
+												<XPos>0</XPos>
+												<YPos>0</YPos>
+												<Flags>5</Flags>
+												<SegmentShape>Constant</SegmentShape>
+											</Point>
+											<Point>
+												<XPos>50</XPos>
+												<YPos>0</YPos>
+												<Flags>0</Flags>
+											</Point>
+											<Point>
+												<XPos>100</XPos>
+												<YPos>-12</YPos>
+												<Flags>37</Flags>
+											</Point>
+										</PointList>
+									</Curve>
+								</RTPC>
+							</RTPCList>
+						</Property>
+					</PropertyList>
+					<ReferenceList>
+						<Reference Name="OutputBus">
+							<ObjectRef Name="env radio" ID="{E48A0619-1DC2-46DE-9739-188A806DF3F6}" WorkUnitID="{5EA89AA1-319C-4D02-9F09-FA6CAEBE7F9C}" />
+						</Reference>
+					</ReferenceList>
+					<ChildrenList>
+						<ActorMixer Name="Radio Playback" ID="{30F1201D-0946-47BA-8A80-FAC2B3A57D2B}" ShortID="1070329212">
+							<Comment>832153189</Comment>
+							<PropertyList>
+								<Property Name="IsGlobalLimit" Type="int16" Value="1" />
+								<Property Name="MaxSoundPerInstance" Type="int16">
+									<ValueList>
+										<Value>2</Value>
+									</ValueList>
+								</Property>
+								<Property Name="OverLimitBehavior" Type="int16" Value="1" />
+								<Property Name="OverrideMaxSoundInstance" Type="bool" Value="True" />
+								<Property Name="OverridePositioning" Type="bool" Value="True" />
+								<Property Name="PositioningType" Type="int16" Value="1" />
+								<Property Name="UseMaxSoundPerInstance" Type="bool">
+									<ValueList>
+										<Value>True</Value>
+									</ValueList>
+								</Property>
+								<Property Name="Volume" Type="Real64">
+									<ValueList>
+										<Value>-6</Value>
+									</ValueList>
+								</Property>
+							</PropertyList>
+							<ReferenceList>
+								<Reference Name="OutputBus">
+									<ObjectRef Name="Master Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{5EA89AA1-319C-4D02-9F09-FA6CAEBE7F9C}" />
+								</Reference>
+							</ReferenceList>
+							<ChildrenList>
+								<ActorMixer Name="World Radios" ID="{77618A4A-A05C-489A-AA12-C9AEF25F37D8}" ShortID="905626791">
+									<Comment>57319643</Comment>
+									<PropertyList>
+										<Property Name="BelowThresholdBehavior" Type="int16" Value="2" />
+										<Property Name="OverridePositioning" Type="bool" Value="True" />
+										<Property Name="OverridePriority" Type="bool" Value="True" />
+										<Property Name="OverrideVirtualVoice" Type="bool" Value="True" />
+										<Property Name="PositioningType" Type="int16" Value="1" />
+										<Property Name="Priority" Type="int16">
+											<ValueList>
+												<Value>55</Value>
+											</ValueList>
+										</Property>
+										<Property Name="PriorityDistanceFactor" Type="bool" Value="True" />
+										<Property Name="PriorityDistanceOffset" Type="int16">
+											<ValueList>
+												<Value>-30</Value>
+											</ValueList>
+										</Property>
+										<Property Name="Volume" Type="Real64">
+											<RTPCList>
+												<RTPC Name="" ID="{41536D5B-4689-4D01-B02C-60D376D1ADEE}" ShortID="1070077902">
+													<GameParameterRef Name="rear_rtpc" ID="{1623506B-C2B3-4A15-BDE5-0BF02C1208AB}" />
+													<Curve Name="" ID="{4A931792-509A-407B-A8DF-2167C0C98F86}">
+														<PropertyList>
+															<Property Name="Flags" Type="int32" Value="3" />
+														</PropertyList>
+														<PointList>
+															<Point>
+																<XPos>-100</XPos>
+																<YPos>4</YPos>
+																<Flags>5</Flags>
+															</Point>
+															<Point>
+																<XPos>1</XPos>
+																<YPos>2</YPos>
+																<Flags>0</Flags>
+															</Point>
+															<Point>
+																<XPos>16.67</XPos>
+																<YPos>0</YPos>
+																<Flags>0</Flags>
+																<SegmentShape>Log3</SegmentShape>
+															</Point>
+															<Point>
+																<XPos>200</XPos>
+																<YPos>-8</YPos>
+																<Flags>37</Flags>
+															</Point>
+														</PointList>
+													</Curve>
+												</RTPC>
+											</RTPCList>
+										</Property>
+									</PropertyList>
+									<ReferenceList>
+										<Reference Name="OutputBus">
+											<ObjectRef Name="Master Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{5EA89AA1-319C-4D02-9F09-FA6CAEBE7F9C}" />
+										</Reference>
+									</ReferenceList>
+									<ChildrenList>
+										<Sound Name="radio_tp_lt_bgm_01_09" ID="{5F26D677-6CA4-439A-A1B9-3B9B80012FF7}" ShortID="697731233" Type="SoundFX">
+											<PropertyList>
+												<Property Name="BelowThresholdBehavior" Type="int16" Value="2" />
+												<Property Name="GameAuxSendVolume" Type="Real64">
+													<ValueList>
+														<Value>4</Value>
+													</ValueList>
+												</Property>
+												<Property Name="IsGlobalLimit" Type="int16" Value="1" />
+												<Property Name="IsLoopingEnabled" Type="bool" Value="True" />
+												<Property Name="IsStreamingEnabled" Type="bool">
+													<ValueList>
+														<Value>True</Value>
+													</ValueList>
+												</Property>
+												<Property Name="MaxSoundPerInstance" Type="int16">
+													<ValueList>
+														<Value>1</Value>
+													</ValueList>
+												</Property>
+												<Property Name="OverLimitBehavior" Type="int16" Value="1" />
+												<Property Name="OverrideGameAuxSends" Type="bool" Value="True" />
+												<Property Name="PriorityDistanceFactor" Type="bool" Value="True" />
+												<Property Name="PriorityDistanceOffset" Type="int16">
+													<ValueList>
+														<Value>-25</Value>
+													</ValueList>
+												</Property>
+												<Property Name="UseGameAuxSends" Type="bool" Value="True" />
+												<Property Name="UseMaxSoundPerInstance" Type="bool">
+													<ValueList>
+														<Value>True</Value>
+													</ValueList>
+												</Property>
+											</PropertyList>
+											<ReferenceList>
+												<Reference Name="OutputBus">
+													<ObjectRef Name="Master Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{5EA89AA1-319C-4D02-9F09-FA6CAEBE7F9C}" />
+												</Reference>
+											</ReferenceList>
+											<ChildrenList>
+												<AudioFileSource Name="tp_lt_bgm_01_09" ID="{4E2C3509-6E77-4446-BB0F-500AC8D2541E}" ShortID="397977263">
+													<Language>SFX</Language>
+													<AudioFile>tp_lt_bgm_01_09.wav</AudioFile>
+												</AudioFileSource>
+											</ChildrenList>
+											<ConversionInfo>
+												<ConversionRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" />
+											</ConversionInfo>
+											<ActiveSourceList>
+												<ActiveSource Name="tp_lt_bgm_01_09" ID="{4E2C3509-6E77-4446-BB0F-500AC8D2541E}" Platform="Linked" />
+											</ActiveSourceList>
+										</Sound>
+										<Sound Name="radio_tp_lt_bgm_01_12" ID="{BEA4DB3B-FBD7-4B28-92D9-F0AFCC277A36}" ShortID="188147222" Type="SoundFX">
+											<PropertyList>
+												<Property Name="BelowThresholdBehavior" Type="int16" Value="2" />
+												<Property Name="GameAuxSendVolume" Type="Real64">
+													<ValueList>
+														<Value>4</Value>
+													</ValueList>
+												</Property>
+												<Property Name="IsGlobalLimit" Type="int16" Value="1" />
+												<Property Name="IsLoopingEnabled" Type="bool" Value="True" />
+												<Property Name="IsStreamingEnabled" Type="bool">
+													<ValueList>
+														<Value>True</Value>
+													</ValueList>
+												</Property>
+												<Property Name="MaxSoundPerInstance" Type="int16">
+													<ValueList>
+														<Value>1</Value>
+													</ValueList>
+												</Property>
+												<Property Name="OverLimitBehavior" Type="int16" Value="1" />
+												<Property Name="OverrideGameAuxSends" Type="bool" Value="True" />
+												<Property Name="PriorityDistanceFactor" Type="bool" Value="True" />
+												<Property Name="PriorityDistanceOffset" Type="int16">
+													<ValueList>
+														<Value>-25</Value>
+													</ValueList>
+												</Property>
+												<Property Name="UseGameAuxSends" Type="bool" Value="True" />
+												<Property Name="UseMaxSoundPerInstance" Type="bool">
+													<ValueList>
+														<Value>True</Value>
+													</ValueList>
+												</Property>
+											</PropertyList>
+											<ReferenceList>
+												<Reference Name="OutputBus">
+													<ObjectRef Name="Master Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{5EA89AA1-319C-4D02-9F09-FA6CAEBE7F9C}" />
+												</Reference>
+											</ReferenceList>
+											<ChildrenList>
+												<AudioFileSource Name="tp_lt_bgm_01_12" ID="{E3962A84-FAF8-4147-B470-2FC5CDFC53E4}" ShortID="540056384">
+													<Language>SFX</Language>
+													<AudioFile>tp_lt_bgm_01_12.wav</AudioFile>
+												</AudioFileSource>
+											</ChildrenList>
+											<ConversionInfo>
+												<ConversionRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" />
+											</ConversionInfo>
+											<ActiveSourceList>
+												<ActiveSource Name="tp_lt_bgm_01_12" ID="{E3962A84-FAF8-4147-B470-2FC5CDFC53E4}" Platform="Linked" />
+											</ActiveSourceList>
+										</Sound>
+										<Sound Name="radio_tp_lt_bgm_01_13" ID="{6F1FCD81-0AC8-4C0A-8021-9D8D1FE14B54}" ShortID="395872584" Type="SoundFX">
+											<PropertyList>
+												<Property Name="BelowThresholdBehavior" Type="int16" Value="2" />
+												<Property Name="GameAuxSendVolume" Type="Real64">
+													<ValueList>
+														<Value>4</Value>
+													</ValueList>
+												</Property>
+												<Property Name="IsGlobalLimit" Type="int16" Value="1" />
+												<Property Name="IsLoopingEnabled" Type="bool" Value="True" />
+												<Property Name="IsStreamingEnabled" Type="bool">
+													<ValueList>
+														<Value>True</Value>
+													</ValueList>
+												</Property>
+												<Property Name="MaxSoundPerInstance" Type="int16">
+													<ValueList>
+														<Value>1</Value>
+													</ValueList>
+												</Property>
+												<Property Name="OverLimitBehavior" Type="int16" Value="1" />
+												<Property Name="OverrideGameAuxSends" Type="bool" Value="True" />
+												<Property Name="PriorityDistanceFactor" Type="bool" Value="True" />
+												<Property Name="PriorityDistanceOffset" Type="int16">
+													<ValueList>
+														<Value>-25</Value>
+													</ValueList>
+												</Property>
+												<Property Name="UseGameAuxSends" Type="bool" Value="True" />
+												<Property Name="UseMaxSoundPerInstance" Type="bool">
+													<ValueList>
+														<Value>True</Value>
+													</ValueList>
+												</Property>
+											</PropertyList>
+											<ReferenceList>
+												<Reference Name="OutputBus">
+													<ObjectRef Name="Master Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{5EA89AA1-319C-4D02-9F09-FA6CAEBE7F9C}" />
+												</Reference>
+											</ReferenceList>
+											<ChildrenList>
+												<AudioFileSource Name="tp_lt_bgm_01_13" ID="{E11E2136-C9CD-455A-8A81-2D70B1E7CE87}" ShortID="397760469">
+													<Language>SFX</Language>
+													<AudioFile>tp_lt_bgm_01_13.wav</AudioFile>
+												</AudioFileSource>
+											</ChildrenList>
+											<ConversionInfo>
+												<ConversionRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" />
+											</ConversionInfo>
+											<ActiveSourceList>
+												<ActiveSource Name="tp_lt_bgm_01_13" ID="{E11E2136-C9CD-455A-8A81-2D70B1E7CE87}" Platform="Linked" />
+											</ActiveSourceList>
+										</Sound>
+										<Sound Name="radio_tp_lt_bgm_01_15" ID="{0BD19A42-2E40-4ACC-A3AD-5293BF38C656}" ShortID="59361031" Type="SoundFX">
+											<PropertyList>
+												<Property Name="BelowThresholdBehavior" Type="int16" Value="2" />
+												<Property Name="GameAuxSendVolume" Type="Real64">
+													<ValueList>
+														<Value>4</Value>
+													</ValueList>
+												</Property>
+												<Property Name="IsGlobalLimit" Type="int16" Value="1" />
+												<Property Name="IsLoopingEnabled" Type="bool" Value="True" />
+												<Property Name="IsStreamingEnabled" Type="bool">
+													<ValueList>
+														<Value>True</Value>
+													</ValueList>
+												</Property>
+												<Property Name="MaxSoundPerInstance" Type="int16">
+													<ValueList>
+														<Value>1</Value>
+													</ValueList>
+												</Property>
+												<Property Name="OverLimitBehavior" Type="int16" Value="1" />
+												<Property Name="OverrideGameAuxSends" Type="bool" Value="True" />
+												<Property Name="PriorityDistanceFactor" Type="bool" Value="True" />
+												<Property Name="PriorityDistanceOffset" Type="int16">
+													<ValueList>
+														<Value>-25</Value>
+													</ValueList>
+												</Property>
+												<Property Name="UseGameAuxSends" Type="bool" Value="True" />
+												<Property Name="UseMaxSoundPerInstance" Type="bool">
+													<ValueList>
+														<Value>True</Value>
+													</ValueList>
+												</Property>
+											</PropertyList>
+											<ReferenceList>
+												<Reference Name="OutputBus">
+													<ObjectRef Name="Master Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{5EA89AA1-319C-4D02-9F09-FA6CAEBE7F9C}" />
+												</Reference>
+											</ReferenceList>
+											<ChildrenList>
+												<AudioFileSource Name="tp_lt_bgm_01_15" ID="{A1727246-1FD3-4A65-AB1F-B8A75BC0A560}" ShortID="809554470">
+													<Language>SFX</Language>
+													<AudioFile>tp_lt_bgm_01_15.wav</AudioFile>
+												</AudioFileSource>
+											</ChildrenList>
+											<ConversionInfo>
+												<ConversionRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" />
+											</ConversionInfo>
+											<ActiveSourceList>
+												<ActiveSource Name="tp_lt_bgm_01_15" ID="{A1727246-1FD3-4A65-AB1F-B8A75BC0A560}" Platform="Linked" />
+											</ActiveSourceList>
+										</Sound>
+									</ChildrenList>
+									<PositioningInfo>
+										<AttenuationInfo>
+											<AttenuationRef Name="World Radio - 30 m" ID="{6FF2EDB6-E334-4A85-9FBC-E26A4C480056}" Platform="Linked" />
+										</AttenuationInfo>
+									</PositioningInfo>
+									<StateInfo>
+										<StateGroupList>
+											<StateGroupInfo>
+												<StateGroupRef Name="bgm_phase_state" ID="{CA8ACFB1-A05C-4404-969A-75D20103654B}" />
+											</StateGroupInfo>
+											<StateGroupInfo>
+												<StateGroupRef Name="mist" ID="{AC7E292D-BA29-4875-92C3-AD5F81746F76}" />
+											</StateGroupInfo>
+										</StateGroupList>
+										<CustomStateList>
+											<CustomState>
+												<StateRef Name="bgm_phase_lost_str" ID="{EDD2FF03-41D1-49CE-883A-E3EB5F65FB1D}" />
+												<State Name="Custom State" ID="{60D86F6C-CB7D-4A86-8E97-9DE7E8A89732}" ShortID="31750046">
+													<PropertyList>
+														<Property Name="Volume" Type="Real64" Value="-200" />
+													</PropertyList>
+												</State>
+											</CustomState>
+											<CustomState>
+												<StateRef Name="bgm_phase_ev_str" ID="{7836670E-68BA-457E-9D89-3F802BBA13C1}" />
+												<State Name="Custom State" ID="{6BE003F9-B939-4E33-9E12-05848DC1CA21}" ShortID="53213671">
+													<PropertyList>
+														<Property Name="Volume" Type="Real64" Value="-200" />
+													</PropertyList>
+												</State>
+											</CustomState>
+											<CustomState>
+												<StateRef Name="mist_weak" ID="{3F429616-A489-4AE1-BFDA-44CCE3CA251B}" />
+												<State Name="Custom State" ID="{01B5C1C3-8549-4091-959C-7F16B59CCB9B}" ShortID="825280224">
+													<PropertyList>
+														<Property Name="Volume" Type="Real64" Value="-200" />
+													</PropertyList>
+												</State>
+											</CustomState>
+											<CustomState>
+												<StateRef Name="bgm_phase_al_btt" ID="{FBB9892F-B8DF-414E-9ACF-8E4347401AC7}" />
+												<State Name="Custom State" ID="{F801574D-9A8B-4DDD-8CFC-37C5C17178C3}" ShortID="796795353">
+													<PropertyList>
+														<Property Name="Volume" Type="Real64" Value="-200" />
+													</PropertyList>
+												</State>
+											</CustomState>
+											<CustomState>
+												<StateRef Name="bgm_phase_lost_btt" ID="{0B33093F-8C22-49A5-89D2-4B9E48DA4A0F}" />
+												<State Name="Custom State" ID="{D3DAC751-88DE-4302-9A65-BD321AE0BABC}" ShortID="889865154">
+													<PropertyList>
+														<Property Name="Volume" Type="Real64" Value="-200" />
+													</PropertyList>
+												</State>
+											</CustomState>
+											<CustomState>
+												<StateRef Name="bgm_phase_al_es" ID="{C3F6D645-FF7C-4E00-8B7C-730D3A24DB58}" />
+												<State Name="Custom State" ID="{6C8491A5-DC48-46DA-B98A-7EDBBB341463}" ShortID="836086493">
+													<PropertyList>
+														<Property Name="Volume" Type="Real64" Value="-200" />
+													</PropertyList>
+												</State>
+											</CustomState>
+											<CustomState>
+												<StateRef Name="bgm_phase_ev_hd" ID="{9A7EC450-F091-413A-943E-643F590EF9B5}" />
+												<State Name="Custom State" ID="{9033599F-B710-4834-AF28-834437CA33A5}" ShortID="354273562">
+													<PropertyList>
+														<Property Name="Volume" Type="Real64" Value="-200" />
+													</PropertyList>
+												</State>
+											</CustomState>
+											<CustomState>
+												<StateRef Name="bgm_phase_al_outr" ID="{DB38D651-D1F1-4D57-80BC-150FBE3B6E27}" />
+												<State Name="Custom State" ID="{E86873BD-394A-46F2-9809-85953BD1B309}" ShortID="363831200">
+													<PropertyList>
+														<Property Name="Volume" Type="Real64" Value="-200" />
+													</PropertyList>
+												</State>
+											</CustomState>
+											<CustomState>
+												<StateRef Name="mist_normal" ID="{C072A66B-D59C-4C70-B909-5569D9748C09}" />
+												<State Name="Custom State" ID="{D03D2E50-6689-427D-9034-F2E6B13696EF}" ShortID="172710431">
+													<PropertyList>
+														<Property Name="Volume" Type="Real64" Value="-200" />
+													</PropertyList>
+												</State>
+											</CustomState>
+											<CustomState>
+												<StateRef Name="bgm_phase_lost_hd" ID="{83CA956C-2D84-428E-9A51-22D9474159AF}" />
+												<State Name="Custom State" ID="{A3FDAB47-595D-49C6-8E13-2D9E92695E50}" ShortID="728191438">
+													<PropertyList>
+														<Property Name="Volume" Type="Real64" Value="-200" />
+													</PropertyList>
+												</State>
+											</CustomState>
+											<CustomState>
+												<StateRef Name="bgm_phase_ev" ID="{0486F56D-C120-4407-B773-0E99D4939AE8}" />
+												<State Name="Custom State" ID="{9BDFF66A-167E-4436-92EB-28FF3AD85EB9}" ShortID="457414732">
+													<PropertyList>
+														<Property Name="Volume" Type="Real64" Value="-200" />
+													</PropertyList>
+												</State>
+											</CustomState>
+											<CustomState>
+												<StateRef Name="bgm_phase_lost" ID="{E2B75498-77B7-4D32-A19C-DF8CC8F5FC60}" />
+												<State Name="Custom State" ID="{C152C12D-6C5F-4D54-ACED-56A524C36976}" ShortID="1070866283">
+													<PropertyList>
+														<Property Name="Volume" Type="Real64" Value="-200" />
+													</PropertyList>
+												</State>
+											</CustomState>
+											<CustomState>
+												<StateRef Name="mist_strong" ID="{8E32ACB9-C81A-4EA7-A686-D86B1E152C06}" />
+												<State Name="Custom State" ID="{39150AB7-138C-42C0-9960-8C884EA55C6A}" ShortID="914614240">
+													<PropertyList>
+														<Property Name="Volume" Type="Real64" Value="-200" />
+													</PropertyList>
+												</State>
+											</CustomState>
+											<CustomState>
+												<StateRef Name="bgm_phase_ev_btt" ID="{14AA44BF-E2F6-427D-98DA-5D37D0F4CA3C}" />
+												<State Name="Custom State" ID="{F9353728-4145-4F13-9E17-68099A6FFC66}" ShortID="881363684">
+													<PropertyList>
+														<Property Name="Volume" Type="Real64" Value="-200" />
+													</PropertyList>
+												</State>
+											</CustomState>
+											<CustomState>
+												<StateRef Name="bgm_phase_al_hd" ID="{B12235CD-7D22-46D4-BD1F-70799DEFF0B5}" />
+												<State Name="Custom State" ID="{01C496C1-0FB0-4EF7-A8A5-42B2D3D6E0E7}" ShortID="123854555">
+													<PropertyList>
+														<Property Name="Volume" Type="Real64" Value="-200" />
+													</PropertyList>
+												</State>
+											</CustomState>
+											<CustomState>
+												<StateRef Name="bgm_phase_al_str" ID="{303D49D7-13C1-4F02-A73F-C609DCA17788}" />
+												<State Name="Custom State" ID="{72DA005C-45DC-4A5D-B63F-BF98178C0FEA}" ShortID="642089204">
+													<PropertyList>
+														<Property Name="Volume" Type="Real64" Value="-200" />
+													</PropertyList>
+												</State>
+											</CustomState>
+											<CustomState>
+												<StateRef Name="bgm_phase_al_ct" ID="{C31652FF-EFC1-49A0-A864-62D6EADECBD9}" />
+												<State Name="Custom State" ID="{A5E5895A-B9E1-45D1-8A47-820081081C2F}" ShortID="154077770">
+													<PropertyList>
+														<Property Name="Volume" Type="Real64" Value="-200" />
+													</PropertyList>
+												</State>
+											</CustomState>
+										</CustomStateList>
+									</StateInfo>
+									<ConversionInfo>
+										<ConversionRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" />
+									</ConversionInfo>
+								</ActorMixer>
+								<RandomSequenceContainer Name="Quiet Radio" ID="{97399998-C7B2-4124-9B2F-4A1CFD330250}" ShortID="38936120">
+									<PropertyList>
+										<Property Name="IsGlobalLimit" Type="int16" Value="1" />
+										<Property Name="MaxSoundPerInstance" Type="int16">
+											<ValueList>
+												<Value>1</Value>
+											</ValueList>
+										</Property>
+										<Property Name="NormalOrShuffle" Type="int16" Value="0" />
+										<Property Name="OverrideGameAuxSends" Type="bool" Value="True" />
+										<Property Name="OverrideMaxSoundInstance" Type="bool" Value="True" />
+										<Property Name="OverridePositioning" Type="bool" Value="True" />
+										<Property Name="OverridePriority" Type="bool" Value="True" />
+										<Property Name="OverrideUserAuxSends" Type="bool" Value="True" />
+										<Property Name="PlayMechanismLoop" Type="bool" Value="True" />
+										<Property Name="PlayMechanismStepOrContinuous" Type="int16" Value="0" />
+										<Property Name="PositioningType" Type="int16" Value="1" />
+										<Property Name="Priority" Type="int16">
+											<ValueList>
+												<Value>79</Value>
+											</ValueList>
+										</Property>
+										<Property Name="PriorityDistanceFactor" Type="bool" Value="True" />
+										<Property Name="PriorityDistanceOffset" Type="int16">
+											<ValueList>
+												<Value>-50</Value>
+											</ValueList>
+										</Property>
+										<Property Name="RandomAvoidRepeatingCount" Type="int32" Value="5" />
+										<Property Name="UseGameAuxSends" Type="bool" Value="True" />
+										<Property Name="UseMaxSoundPerInstance" Type="bool">
+											<ValueList>
+												<Value>True</Value>
+											</ValueList>
+										</Property>
+										<Property Name="UserAuxSendVolume0" Type="Real64">
+											<ValueList>
+												<Value>18</Value>
+											</ValueList>
+										</Property>
+										<Property Name="Volume" Type="Real64">
+											<ValueList>
+												<Value>4</Value>
+											</ValueList>
+										</Property>
+									</PropertyList>
+									<ReferenceList>
+										<Reference Name="OutputBus">
+											<ObjectRef Name="Master Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{5EA89AA1-319C-4D02-9F09-FA6CAEBE7F9C}" />
+										</Reference>
+									</ReferenceList>
+									<ChildrenList>
+										<Sound Name="LostTapes_quiet_tp_lt_bgm_01_06" ID="{7569E3B5-486B-4CBF-947D-299A20257C98}" ShortID="883578277" Type="SoundFX">
+											<PropertyList>
+												<Property Name="BelowThresholdBehavior" Type="int16" Value="2" />
+												<Property Name="GameAuxSendVolume" Type="Real64">
+													<ValueList>
+														<Value>8</Value>
+													</ValueList>
+												</Property>
+												<Property Name="IsGlobalLimit" Type="int16" Value="1" />
+												<Property Name="IsStreamingEnabled" Type="bool">
+													<ValueList>
+														<Value>True</Value>
+													</ValueList>
+												</Property>
+												<Property Name="MaxSoundPerInstance" Type="int16">
+													<ValueList>
+														<Value>1</Value>
+													</ValueList>
+												</Property>
+												<Property Name="OverLimitBehavior" Type="int16" Value="1" />
+												<Property Name="OverridePriority" Type="bool" Value="True" />
+												<Property Name="OverrideVirtualVoice" Type="bool" Value="True" />
+												<Property Name="PriorityDistanceFactor" Type="bool" Value="True" />
+												<Property Name="PriorityDistanceOffset" Type="int16">
+													<ValueList>
+														<Value>-25</Value>
+													</ValueList>
+												</Property>
+												<Property Name="UseGameAuxSends" Type="bool" Value="True" />
+												<Property Name="UseMaxSoundPerInstance" Type="bool">
+													<ValueList>
+														<Value>True</Value>
+													</ValueList>
+												</Property>
+											</PropertyList>
+											<ReferenceList>
+												<Reference Name="OutputBus">
+													<ObjectRef Name="Master Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{5EA89AA1-319C-4D02-9F09-FA6CAEBE7F9C}" />
+												</Reference>
+											</ReferenceList>
+											<ChildrenList>
+												<AudioFileSource Name="tp_lt_bgm_01_06" ID="{C0F1F655-760F-661B-FC89-26C3CDB8A0F1}" ShortID="751509477">
+													<Language>SFX</Language>
+													<AudioFile>tp_lt_bgm_01_06.wav</AudioFile>
+												</AudioFileSource>
+											</ChildrenList>
+											<ConversionInfo>
+												<ConversionRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" />
+											</ConversionInfo>
+											<ActiveSourceList>
+												<ActiveSource Name="tp_lt_bgm_01_06" ID="{C0F1F655-760F-661B-FC89-26C3CDB8A0F1}" Platform="Linked" />
+											</ActiveSourceList>
+										</Sound>
+										<Sound Name="LostTapes_quiet_tp_lt_bgm_01_09" ID="{A07B9CE8-61EB-48EC-BC28-3F4E7F266889}" ShortID="883578282" Type="SoundFX">
+											<PropertyList>
+												<Property Name="BelowThresholdBehavior" Type="int16" Value="2" />
+												<Property Name="GameAuxSendVolume" Type="Real64">
+													<ValueList>
+														<Value>8</Value>
+													</ValueList>
+												</Property>
+												<Property Name="IsGlobalLimit" Type="int16" Value="1" />
+												<Property Name="IsStreamingEnabled" Type="bool">
+													<ValueList>
+														<Value>True</Value>
+													</ValueList>
+												</Property>
+												<Property Name="MaxSoundPerInstance" Type="int16">
+													<ValueList>
+														<Value>1</Value>
+													</ValueList>
+												</Property>
+												<Property Name="OverLimitBehavior" Type="int16" Value="1" />
+												<Property Name="OverridePriority" Type="bool" Value="True" />
+												<Property Name="OverrideVirtualVoice" Type="bool" Value="True" />
+												<Property Name="PriorityDistanceFactor" Type="bool" Value="True" />
+												<Property Name="PriorityDistanceOffset" Type="int16">
+													<ValueList>
+														<Value>-25</Value>
+													</ValueList>
+												</Property>
+												<Property Name="UseGameAuxSends" Type="bool" Value="True" />
+												<Property Name="UseMaxSoundPerInstance" Type="bool">
+													<ValueList>
+														<Value>True</Value>
+													</ValueList>
+												</Property>
+											</PropertyList>
+											<ReferenceList>
+												<Reference Name="OutputBus">
+													<ObjectRef Name="Master Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{5EA89AA1-319C-4D02-9F09-FA6CAEBE7F9C}" />
+												</Reference>
+											</ReferenceList>
+											<ChildrenList>
+												<AudioFileSource Name="tp_lt_bgm_01_09" ID="{50834F75-6CAF-45C3-A4AC-304EE1535B38}" ShortID="826693196">
+													<Language>SFX</Language>
+													<AudioFile>tp_lt_bgm_01_09.wav</AudioFile>
+												</AudioFileSource>
+											</ChildrenList>
+											<ConversionInfo>
+												<ConversionRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" />
+											</ConversionInfo>
+											<ActiveSourceList>
+												<ActiveSource Name="tp_lt_bgm_01_09" ID="{50834F75-6CAF-45C3-A4AC-304EE1535B38}" Platform="Linked" />
+											</ActiveSourceList>
+										</Sound>
+										<Sound Name="LostTapes_quiet_tp_lt_bgm_01_12" ID="{89560D61-4A3E-4150-9403-3B41ADD3164F}" ShortID="866800690" Type="SoundFX">
+											<PropertyList>
+												<Property Name="BelowThresholdBehavior" Type="int16" Value="2" />
+												<Property Name="GameAuxSendVolume" Type="Real64">
+													<ValueList>
+														<Value>8</Value>
+													</ValueList>
+												</Property>
+												<Property Name="IsGlobalLimit" Type="int16" Value="1" />
+												<Property Name="IsStreamingEnabled" Type="bool">
+													<ValueList>
+														<Value>True</Value>
+													</ValueList>
+												</Property>
+												<Property Name="MaxSoundPerInstance" Type="int16">
+													<ValueList>
+														<Value>1</Value>
+													</ValueList>
+												</Property>
+												<Property Name="OverLimitBehavior" Type="int16" Value="1" />
+												<Property Name="OverridePriority" Type="bool" Value="True" />
+												<Property Name="OverrideVirtualVoice" Type="bool" Value="True" />
+												<Property Name="PriorityDistanceFactor" Type="bool" Value="True" />
+												<Property Name="PriorityDistanceOffset" Type="int16">
+													<ValueList>
+														<Value>-25</Value>
+													</ValueList>
+												</Property>
+												<Property Name="UseGameAuxSends" Type="bool" Value="True" />
+												<Property Name="UseMaxSoundPerInstance" Type="bool">
+													<ValueList>
+														<Value>True</Value>
+													</ValueList>
+												</Property>
+											</PropertyList>
+											<ReferenceList>
+												<Reference Name="OutputBus">
+													<ObjectRef Name="Master Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{5EA89AA1-319C-4D02-9F09-FA6CAEBE7F9C}" />
+												</Reference>
+											</ReferenceList>
+											<ChildrenList>
+												<AudioFileSource Name="tp_lt_bgm_01_12" ID="{DA5F97A4-0640-4D9D-B909-EDAE8B88C2C7}" ShortID="471057431">
+													<Language>SFX</Language>
+													<AudioFile>tp_lt_bgm_01_12.wav</AudioFile>
+												</AudioFileSource>
+											</ChildrenList>
+											<ConversionInfo>
+												<ConversionRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" />
+											</ConversionInfo>
+											<ActiveSourceList>
+												<ActiveSource Name="tp_lt_bgm_01_12" ID="{DA5F97A4-0640-4D9D-B909-EDAE8B88C2C7}" Platform="Linked" />
+											</ActiveSourceList>
+										</Sound>
+										<Sound Name="LostTapes_quiet_tp_lt_bgm_01_13" ID="{81ADB4EF-1C89-437B-A2DA-A52BDACDB9A0}" ShortID="866800691" Type="SoundFX">
+											<PropertyList>
+												<Property Name="BelowThresholdBehavior" Type="int16" Value="2" />
+												<Property Name="GameAuxSendVolume" Type="Real64">
+													<ValueList>
+														<Value>8</Value>
+													</ValueList>
+												</Property>
+												<Property Name="IsGlobalLimit" Type="int16" Value="1" />
+												<Property Name="IsStreamingEnabled" Type="bool">
+													<ValueList>
+														<Value>True</Value>
+													</ValueList>
+												</Property>
+												<Property Name="MaxSoundPerInstance" Type="int16">
+													<ValueList>
+														<Value>1</Value>
+													</ValueList>
+												</Property>
+												<Property Name="OverLimitBehavior" Type="int16" Value="1" />
+												<Property Name="OverridePriority" Type="bool" Value="True" />
+												<Property Name="OverrideVirtualVoice" Type="bool" Value="True" />
+												<Property Name="PriorityDistanceFactor" Type="bool" Value="True" />
+												<Property Name="PriorityDistanceOffset" Type="int16">
+													<ValueList>
+														<Value>-25</Value>
+													</ValueList>
+												</Property>
+												<Property Name="UseGameAuxSends" Type="bool" Value="True" />
+												<Property Name="UseMaxSoundPerInstance" Type="bool">
+													<ValueList>
+														<Value>True</Value>
+													</ValueList>
+												</Property>
+											</PropertyList>
+											<ReferenceList>
+												<Reference Name="OutputBus">
+													<ObjectRef Name="Master Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{5EA89AA1-319C-4D02-9F09-FA6CAEBE7F9C}" />
+												</Reference>
+											</ReferenceList>
+											<ChildrenList>
+												<AudioFileSource Name="tp_lt_bgm_01_13" ID="{EE18E198-9D95-44CA-BE00-EF68AB082104}" ShortID="76823671">
+													<Language>SFX</Language>
+													<AudioFile>tp_lt_bgm_01_13.wav</AudioFile>
+												</AudioFileSource>
+											</ChildrenList>
+											<ConversionInfo>
+												<ConversionRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" />
+											</ConversionInfo>
+											<ActiveSourceList>
+												<ActiveSource Name="tp_lt_bgm_01_13" ID="{EE18E198-9D95-44CA-BE00-EF68AB082104}" Platform="Linked" />
+											</ActiveSourceList>
+										</Sound>
+										<Sound Name="LostTapes_quiet_tp_lt_bgm_01_14" ID="{670043F8-FF86-48A2-91D2-C984D15FA714}" ShortID="866800692" Type="SoundFX">
+											<PropertyList>
+												<Property Name="BelowThresholdBehavior" Type="int16" Value="2" />
+												<Property Name="GameAuxSendVolume" Type="Real64">
+													<ValueList>
+														<Value>8</Value>
+													</ValueList>
+												</Property>
+												<Property Name="IsGlobalLimit" Type="int16" Value="1" />
+												<Property Name="IsStreamingEnabled" Type="bool">
+													<ValueList>
+														<Value>True</Value>
+													</ValueList>
+												</Property>
+												<Property Name="MaxSoundPerInstance" Type="int16">
+													<ValueList>
+														<Value>1</Value>
+													</ValueList>
+												</Property>
+												<Property Name="OverLimitBehavior" Type="int16" Value="1" />
+												<Property Name="OverridePriority" Type="bool" Value="True" />
+												<Property Name="OverrideVirtualVoice" Type="bool" Value="True" />
+												<Property Name="PriorityDistanceFactor" Type="bool" Value="True" />
+												<Property Name="PriorityDistanceOffset" Type="int16">
+													<ValueList>
+														<Value>-25</Value>
+													</ValueList>
+												</Property>
+												<Property Name="UseGameAuxSends" Type="bool" Value="True" />
+												<Property Name="UseMaxSoundPerInstance" Type="bool">
+													<ValueList>
+														<Value>True</Value>
+													</ValueList>
+												</Property>
+											</PropertyList>
+											<ReferenceList>
+												<Reference Name="OutputBus">
+													<ObjectRef Name="Master Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{5EA89AA1-319C-4D02-9F09-FA6CAEBE7F9C}" />
+												</Reference>
+											</ReferenceList>
+											<ChildrenList>
+												<AudioFileSource Name="tp_lt_bgm_01_14" ID="{DDF95265-AAD3-489F-A96E-F86FDA9EC721}" ShortID="468806324">
+													<Language>SFX</Language>
+													<AudioFile>tp_lt_bgm_01_14.wav</AudioFile>
+												</AudioFileSource>
+											</ChildrenList>
+											<ConversionInfo>
+												<ConversionRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" />
+											</ConversionInfo>
+											<ActiveSourceList>
+												<ActiveSource Name="tp_lt_bgm_01_14" ID="{DDF95265-AAD3-489F-A96E-F86FDA9EC721}" Platform="Linked" />
+											</ActiveSourceList>
+										</Sound>
+										<Sound Name="LostTapes_quiet_tp_lt_bgm_01_15" ID="{8D4F7B6A-A599-4F59-BFF3-A40F60762A51}" ShortID="866800693" Type="SoundFX">
+											<PropertyList>
+												<Property Name="BelowThresholdBehavior" Type="int16" Value="2" />
+												<Property Name="GameAuxSendVolume" Type="Real64">
+													<ValueList>
+														<Value>8</Value>
+													</ValueList>
+												</Property>
+												<Property Name="IsGlobalLimit" Type="int16" Value="1" />
+												<Property Name="IsStreamingEnabled" Type="bool">
+													<ValueList>
+														<Value>True</Value>
+													</ValueList>
+												</Property>
+												<Property Name="MaxSoundPerInstance" Type="int16">
+													<ValueList>
+														<Value>1</Value>
+													</ValueList>
+												</Property>
+												<Property Name="OverLimitBehavior" Type="int16" Value="1" />
+												<Property Name="OverridePriority" Type="bool" Value="True" />
+												<Property Name="OverrideVirtualVoice" Type="bool" Value="True" />
+												<Property Name="PriorityDistanceFactor" Type="bool" Value="True" />
+												<Property Name="PriorityDistanceOffset" Type="int16">
+													<ValueList>
+														<Value>-25</Value>
+													</ValueList>
+												</Property>
+												<Property Name="UseGameAuxSends" Type="bool" Value="True" />
+												<Property Name="UseMaxSoundPerInstance" Type="bool">
+													<ValueList>
+														<Value>True</Value>
+													</ValueList>
+												</Property>
+											</PropertyList>
+											<ReferenceList>
+												<Reference Name="OutputBus">
+													<ObjectRef Name="Master Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{5EA89AA1-319C-4D02-9F09-FA6CAEBE7F9C}" />
+												</Reference>
+											</ReferenceList>
+											<ChildrenList>
+												<AudioFileSource Name="tp_lt_bgm_01_15" ID="{664C7D0E-13CA-4E72-9FE8-AA6EFAE3F6D6}" ShortID="28687543">
+													<Language>SFX</Language>
+													<AudioFile>tp_lt_bgm_01_15.wav</AudioFile>
+												</AudioFileSource>
+											</ChildrenList>
+											<ConversionInfo>
+												<ConversionRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" />
+											</ConversionInfo>
+											<ActiveSourceList>
+												<ActiveSource Name="tp_lt_bgm_01_15" ID="{664C7D0E-13CA-4E72-9FE8-AA6EFAE3F6D6}" Platform="Linked" />
+											</ActiveSourceList>
+										</Sound>
+									</ChildrenList>
+									<PositioningInfo>
+										<AttenuationInfo>
+											<AttenuationRef Name="Quiet Radio - 50 m" ID="{9FEA69CC-FD99-59BA-9C0E-C643F4AD6C3E}" Platform="Linked" />
+										</AttenuationInfo>
+									</PositioningInfo>
+									<Playlist>
+										<ItemRef Name="LostTapes_quiet_tp_lt_bgm_01_06" ID="{7569E3B5-486B-4CBF-947D-299A20257C98}" />
+										<ItemRef Name="LostTapes_quiet_tp_lt_bgm_01_09" ID="{A07B9CE8-61EB-48EC-BC28-3F4E7F266889}" />
+										<ItemRef Name="LostTapes_quiet_tp_lt_bgm_01_12" ID="{89560D61-4A3E-4150-9403-3B41ADD3164F}" />
+										<ItemRef Name="LostTapes_quiet_tp_lt_bgm_01_13" ID="{81ADB4EF-1C89-437B-A2DA-A52BDACDB9A0}" />
+										<ItemRef Name="LostTapes_quiet_tp_lt_bgm_01_14" ID="{670043F8-FF86-48A2-91D2-C984D15FA714}" />
+										<ItemRef Name="LostTapes_quiet_tp_lt_bgm_01_15" ID="{8D4F7B6A-A599-4F59-BFF3-A40F60762A51}" />
+									</Playlist>
+								</RandomSequenceContainer>
+							</ChildrenList>
+							<PositioningInfo>
+								<AttenuationInfo>
+									<AttenuationRef Name="Radio Playback - 40 m" ID="{FE8F79D8-08B2-431A-AADD-4EA521ED817D}" Platform="Linked" />
+								</AttenuationInfo>
+							</PositioningInfo>
+							<ConversionInfo>
+								<ConversionRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" />
+							</ConversionInfo>
+						</ActorMixer>
+					</ChildrenList>
+					<PositioningInfo>
+						<AttenuationInfo>
+							<AttenuationRef Name="World Radio - 30 m" ID="{6FF2EDB6-E334-4A85-9FBC-E26A4C480056}" Platform="Linked" />
+						</AttenuationInfo>
+					</PositioningInfo>
+					<ConversionInfo>
+						<ConversionRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" />
+					</ConversionInfo>
+				</ActorMixer>
+			</ChildrenList>
+		</WorkUnit>
+	</AudioObjects>
+</WwiseDocument>
